@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a passionate software developer with a keen in
 🌱 I'm always learning new technologies and improving my skills.
 👯 I'm looking to collaborate on innovative and impactful projects.
 💬 Ask me about anything related to coding, technology, or open-source.
-📫 How to reach me: [your-email@example.com]
+📫 How to reach me: [vinjai654@gmail.com]
 ⚡ Fun fact: I love solving real-world problems through elegant code and exploring new frameworks.
 
 🛠️ Languages and Tools
